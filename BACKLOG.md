@@ -217,6 +217,13 @@ JSON 四字段 `axiom_bodies` / `lang` / `theory_sig` / `sig_mismatch` ·
 
 ---
 
+## 文档数字三态纪律（2026-11-29 立，源于 81/81 事故与 review-draft DOC_SYNC）
+
+文档里的计数只有三种身份：**现行索引**（读者当成"现在"的，发版必同步）、
+**历史沿革**（lineage / 版本表旧行，改了就是毁档）、**历史档案**（PATCH 回执 /
+RUNRESULT / archive 套件，一律不动）。改数前先判身份，**禁止全局替换**；
+CAPABILITY.md 的实测快照随每次发版重跑更新，`as_of` 不得过期。
+
 ## 0.2.1 纯实践收编（立法者放权「全实现」后落盘）
 
 - 已收编：四项元能力五词（`shape:`/`bind:`/`rewrite:`/`split:`/`mode:`）、
