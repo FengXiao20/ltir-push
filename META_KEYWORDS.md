@@ -1,6 +1,6 @@
 # LTIR 元编程关键词表（立法稿 · 待批）
 
-**基底**：2026-11-27 拉到的最新 main · `VERSION 0.1.1` · 84 文件 · SMOKE 445/445 · regress 81/81
+**基底**：2026-11-28 当前 main · `VERSION 0.2.1` · 105 文件 · SMOKE 445/445 · regress 127/127
 **状态**：纸面立法，未落实现、未编译、未推仓库、`lab_codes.tsv` 未 append
 **建议入仓名**：`META_KEYWORDS.md`
 

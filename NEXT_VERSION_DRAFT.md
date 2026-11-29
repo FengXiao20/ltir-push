@@ -1,6 +1,6 @@
 # LTIR 下个版本草案（0.1.2 → 0.2.0）
 
-**基底**：2026-11-27 最新 main · `VERSION 0.1.1` · 84 文件 · SMOKE 445/445 · regress 81/81 · `core/` 11 件门禁 OK
+**基底**：2026-11-28 当前 main · `VERSION 0.2.1` · 105 文件 · SMOKE 445/445 · regress 127/127 · `core/` 11 件门禁 OK
 **状态**：纸面草案，未落包、未编译、未推仓库、码表未 append
 **建议入仓名**：`NEXT_VERSION_DRAFT.md`
 

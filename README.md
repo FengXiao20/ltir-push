@@ -150,7 +150,7 @@ into `False`. Abstention is a feature, not a bug.
 | `core/` | the eleven frozen ℚ-domain kernel files (SHA-gated, untouched) |
 | `axioms/` | loadable axiom modules (`.ltir`, registration-only) |
 | `fixtures/` | demo & regression scrolls |
-| `tests/` | SMOKE suite `smoke009.sh` (445/445) + `regress_bugfix.sh` (81/81); pre-0.0.9 suites archived under `tests/archive/` |
+| `tests/` | SMOKE suite `smoke009.sh` (445/445) + `regress_bugfix.sh` (127/127); pre-0.0.9 suites archived under `tests/archive/` |
 | `SYNTAX.md` | full legislation text (Chinese, with English edition appended) |
 | `QUICK_TOUR.md` | one-page quick tour (bilingual 中英) |
 | `PATCH_A.md` | the implicit-power binding patch |
