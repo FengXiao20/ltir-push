@@ -50,7 +50,7 @@
 - **已入仓**（强度草案试验版被推上了 main）：`sig_mode:` `ordinal:` `benchmark:` `metatheory:` `notation:` `con_base:` `by:`
 - **已核空闲**（源码 0 次）：`gap:` `reformulate:` `depth:` `trace:` `quote:` `reflect:` `dispatch:` `macro:` `template:` `bootstrap:`
 
-> ⚠️ 如实报：`PATCH_STRENGTH_TRIAL.md` 原写「本地试验、不推仓库」，现已出现在 main 顶层文档里；本草案以「已入仓」为基底。
+> ⚠️ 如实报：`PATCH_STRENGTH_TRIAL.md` 原写「本地试验、不推仓库」，现已入仓（归档在 `docs/patches/`）；本草案以「已入仓」为基底。
 
 ## 4. 函数 / 规则命名规范（主菜）
 

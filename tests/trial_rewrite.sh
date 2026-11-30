@@ -295,7 +295,7 @@ ck "reflect 卷 --tri stdout 0 字节" "$("$BIN" verify "$TMP/rf.ltir" --tri 2>/
 ckn "--json 不被 reflect 输出污染" "$(J "$TMP/rf.ltir")" 'reflect:'
 
 echo "== ㉒ r2 / bug C：文档 L1 措辞与实现自洽 =="
-ckc "L1 不再写「rewrite 缺 trial 即弃权」" "$(grep 'L1 锚定' PATCH_0.2.1_REMAKE.md)" 'strict 下只登记'
+ckc "L1 不再写「rewrite 缺 trial 即弃权」" "$(grep 'L1 锚定' docs/patches/PATCH_0.2.1_REMAKE.md)" 'strict 下只登记'
 ckc "strict 无码行为仍成立" "$(J "$TMP/strict.ltir")" '"meta_rewrites":0'
 ckn "strict 不产 E-META-ANCHOR" "$(V "$TMP/strict.ltir")" 'E-META-ANCHOR'
 

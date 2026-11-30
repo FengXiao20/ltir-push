@@ -142,6 +142,15 @@ No fake verdicts on transcendental identities, no universal claims over infinite
 domains, no theorem prover posing as an arithmetic unit, no folding `UNDECIDED`
 into `False`. Abstention is a feature, not a bug.
 
+## Documentation
+
+| Document | Use it for |
+|---|---|
+| `QUICK_TOUR.md` | 5-minute tour of the language (中英) |
+| `SYNTAX.md` | the full legislation text |
+| `CAPABILITY.md` | what the engine decides, and what it abstains on |
+| `docs/patches/` | historical patch notes, 0.1.0 → 0.2.1 |
+
 ## Repository map
 
 | Path | Content |
@@ -153,7 +162,7 @@ into `False`. Abstention is a feature, not a bug.
 | `tests/` | SMOKE suite `smoke009.sh` (445/445) + `regress_bugfix.sh` (127/127) + `trial_rewrite.sh` (98/98); pre-0.0.9 suites archived under `tests/archive/` |
 | `SYNTAX.md` | full legislation text (Chinese, with English edition appended) |
 | `QUICK_TOUR.md` | one-page quick tour (bilingual 中英) |
-| `PATCH_A.md` | the implicit-power binding patch |
+| `docs/patches/` | historical patch notes (0.1.0 → 0.2.1), indexed there |
 
 ## Version
 
