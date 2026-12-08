@@ -1,5 +1,7 @@
 # LTIR
 
+![C--Plus--Plus](https://img.shields.io/badge/Tag-C%2B%2B17-blue) ![Logic--Verifier](https://img.shields.io/badge/Tag-Logic--Verifier-blueviolet) ![Formal--Verification](https://img.shields.io/badge/Tag-Formal--Verification-green) ![Termux](https://img.shields.io/badge/Tag-Termux-orange) ![CLI--Tools](https://img.shields.io/badge/Tag-CLI--Tools-red)
+
 **An exact calculator and a math verifier that refuses to bluff.**
 
 You feed it mathematical assertions; it answers line by line with one of three verdicts:
